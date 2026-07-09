@@ -70,7 +70,7 @@ An animated 3D visualisation built from the **WorldPop 1 km grid**, where every 
 **Languages** Python · SQL
 **Deep learning** PyTorch · OpenCV · object detection · CNNs · exploring vision-language models (CLIP)
 **Geospatial Python** GeoPandas · Rasterio · ArcPy · Shapely · GDAL
-**Remote sensing** Google Earth Engine · optical &amp; SAR imagery · change detection · LULC classification · GNSS/TEC
+**Remote sensing** Google Earth Engine · optical & SAR imagery · change detection · LULC classification · GNSS/TEC
 **Photogrammetry** UAV imagery · structure-from-motion · 3D reconstruction · DSM/DTM generation
 **GIS** ArcGIS Pro · QGIS · PostGIS · spatial databases · cartographic design
 

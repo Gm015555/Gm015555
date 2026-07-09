@@ -20,7 +20,7 @@
 
 MS Remote Sensing &amp; GIS candidate at the **Institute of Space Technology, Islamabad**, with **4+ years** of applied geospatial work on national-scale government programmes in Pakistan — cadastral mapping, municipal asset inventories, and flood disaster response.
 
-My research sits where **computer vision meets photogrammetry**. My thesis detects roadside infrastructure in crowdsourced street-level imagery and recovers its real-world coordinates. Along the way I published **[quakeion](https://github.com/Gm015555/quakeion)**, an open-source library for earthquake–ionosphere analysis, on PyPI.
+My work spans **satellite image analysis, advanced GIS, and computer vision**. I process optical and SAR imagery for land cover classification and change detection, build spatial models for planning and disaster response, and apply deep learning to imagery that conventional GIS cannot interpret. My thesis detects roadside infrastructure in crowdsourced street-level imagery and recovers its real-world coordinates. Along the way I published **[quakeion](https://github.com/Gm015555/quakeion)**, an open-source library for earthquake–ionosphere analysis, on PyPI.
 
 Currently looking toward doctoral research in **vision-language models for remote sensing**.
 
@@ -34,7 +34,7 @@ Currently looking toward doctoral research in **vision-language models for remot
 
 ```python
 import quakeion as qi
-qi.report("pakistan 2005")
+qi.report("japan 2025")
 ```
 
 That single line finds the earthquake in the USGS catalogue, selects the nearest GNSS stations, downloads global ionosphere maps, computes ROT and ROTI at every raw epoch, flags statistical anomalies, screens geomagnetic storm days against **both** the Kp and Dst indices, and writes four publication-ready figures. Any earthquake on Earth, 1995 to today. No API keys, no accounts.
@@ -57,7 +57,23 @@ A deep learning pipeline that detects roadside infrastructure — utility poles 
 
 ---
 
-### 🗺️ 3D Global Population Density (2015–2030)
+### 🛰️ Satellite Image Analysis
+
+Processing optical and SAR imagery for land cover classification, change detection, and environmental monitoring — from preprocessing and atmospheric correction through supervised and deep learning classification, accuracy assessment, and cartographic output. Work spanning Sentinel and Landsat archives, Google Earth Engine pipelines, and flood extent mapping for disaster response.
+
+**Stack:** Google Earth Engine · Python (Rasterio, NumPy) · SNAP · ArcGIS Pro
+
+---
+
+### 🗺️ Advanced Spatial Analysis
+
+Spatial modelling for planning and decision support: suitability and accessibility analysis, network and routing problems, interpolation and surface modelling, spatial statistics, and geodatabase design. Applied at scale to cadastral records, municipal asset inventories, and public health facility distribution.
+
+**Stack:** ArcGIS Pro · QGIS · PostGIS · GeoPandas · ArcPy
+
+---
+
+### 📊 3D Global Population Density (2015–2030)
 
 An animated 3D visualisation built from the **WorldPop 1 km grid**, where every spike's height encodes how densely people live in that cell and tinted patches mark growth since the previous epoch. Roughly 8.12 billion people rendered as terrain.
 
@@ -68,11 +84,16 @@ An animated 3D visualisation built from the **WorldPop 1 km grid**, where every 
 ## Toolbox
 
 **Languages** Python · SQL
+
 **Deep learning** PyTorch · OpenCV · object detection · CNNs · exploring vision-language models (CLIP)
+
 **Geospatial Python** GeoPandas · Rasterio · ArcPy · Shapely · GDAL
-**Remote sensing** Google Earth Engine · optical & SAR imagery · change detection · LULC classification · GNSS/TEC
+
+**Satellite imagery** Google Earth Engine · Sentinel & Landsat · optical & SAR · change detection · LULC classification · GNSS/TEC
+
 **Photogrammetry** UAV imagery · structure-from-motion · 3D reconstruction · DSM/DTM generation
-**GIS** ArcGIS Pro · QGIS · PostGIS · spatial databases · cartographic design
+
+**Advanced GIS** ArcGIS Pro · QGIS · PostGIS · spatial modelling · network analysis · geodatabase design · cartographic design
 
 ---
 
